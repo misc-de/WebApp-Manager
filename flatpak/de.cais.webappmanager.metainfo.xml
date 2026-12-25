@@ -53,6 +53,12 @@
   <content_rating type="oars-1.1"/>
 
   <releases>
+    <release version="71" date="2026-12-25">
+      <description>
+        <p>Runs on the GNOME 51 platform with Python 3.14. GNOME 49, which
+        it used so far, no longer receives updates.</p>
+      </description>
+    </release>
     <release version="70" date="2026-09-28">
       <description>
         <p>Starts roughly twice as fast on a phone: browser profile sizes are

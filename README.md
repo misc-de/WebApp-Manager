@@ -42,7 +42,7 @@ Available for x86_64 and aarch64 (phones running Phosh/FuriOS included).
 Building the package yourself instead:
 
 ```
-flatpak install flathub org.gnome.Platform//49 org.gnome.Sdk//49
+flatpak install flathub org.gnome.Platform//51 org.gnome.Sdk//51
 make flatpak-build
 flatpak install --user repo de.cais.webappmanager
 ```

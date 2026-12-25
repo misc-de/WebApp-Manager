@@ -141,7 +141,7 @@ Split across four modules forming a one-directional dependency graph
 
 ### Packaging
 - [flatpak/de.cais.webappmanager.yml](flatpak/de.cais.webappmanager.yml) —
-  Flatpak manifest against org.gnome.Platform 49, which already ships Python,
+  Flatpak manifest against org.gnome.Platform 51, which already ships Python,
   PyGObject and pycairo; Pillow and the cairosvg chain are built as modules
   (pure-python ones from `py3-none-any` wheels, Pillow and cffi from sdists so
   the manifest stays architecture-independent for aarch64 phones).

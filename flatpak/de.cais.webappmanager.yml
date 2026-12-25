@@ -13,7 +13,7 @@
 # nothing wider than needed is requested (notably: no --filesystem=home).
 app-id: de.cais.webappmanager
 runtime: org.gnome.Platform
-runtime-version: '49'
+runtime-version: '51'
 sdk: org.gnome.Sdk
 command: webapp-manager
 
@@ -55,7 +55,7 @@ finish-args:
 
 modules:
   # --- Python dependencies -------------------------------------------------
-  # org.gnome.Platform 49 ships Python 3.13, PyGObject and pycairo, but not
+  # org.gnome.Platform 51 ships Python 3.14, PyGObject and pycairo, but not
   # Pillow (required) or cairosvg (optional, gates SVG icon import). Built
   # from sdists so the manifest stays architecture-independent -- this app
   # targets mobile devices (Phosh/FuriOS on aarch64) as well as desktops.
