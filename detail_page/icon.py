@@ -920,7 +920,7 @@ class DetailPageIconMixin:
         host = (host or '').lower().strip()
         if not host:
             return set()
-        bare = host[4:] if host.startswith('www.') else host
+        bare = host.removeprefix('www.')
         return {host, bare, f'www.{bare}'}
 
     def _public_root_hosts_for_icon_fallback(self, host):
